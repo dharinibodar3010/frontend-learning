@@ -1,0 +1,113 @@
+{
+  "tasks": [
+    {
+      "title": "delimitation bill passed",
+      "taskCategory": "Personal",
+      "taskPriority": "High",
+      "dueDate": "2026-12-05",
+      "taskStatus": "Completed",
+      "taskDescription": "delimitation bill passed in loksabha",
+      "id": "_CE_jT-o71E"
+    },
+    {
+      "title": "performed crud app using react js axios api",
+      "taskCategory": "Urgent",
+      "taskPriority": "High",
+      "dueDate": "2026-12-06",
+      "taskStatus": "Pending",
+      "taskDescription": "done on high priority based",
+      "id": "PQ35Os-6Bl8"
+    },
+    {
+      "title": "completed laravel sanctum rest api ",
+      "taskCategory": "Personal",
+      "taskPriority": "Low",
+      "dueDate": "2026-12-16",
+      "taskStatus": "Pending",
+      "taskDescription": "done i on before due date",
+      "id": "pKn3-2VWyok"
+    },
+    {
+      "title": "crud app",
+      "taskCategory": "Work",
+      "taskPriority": "Medium",
+      "dueDate": "2026-12-05",
+      "taskStatus": "Pending",
+      "taskDescription": "done it",
+      "id": "EEfb1peBBQw"
+    },
+    {
+      "title": "node js rest api via upload on railway",
+      "taskCategory": "Work",
+      "taskPriority": "Medium",
+      "dueDate": "2026-12-11",
+      "taskStatus": "Pending",
+      "taskDescription": "done it",
+      "id": "vsYua3fCSLM"
+    },
+    {
+      "title": "next js api creations",
+      "taskCategory": "Work",
+      "taskPriority": "Medium",
+      "dueDate": "2025-11-04",
+      "taskStatus": "In Progress",
+      "taskDescription": "done it on priority based",
+      "id": "YiDNMfgeW2w"
+    },
+    {
+      "title": "abcd",
+      "taskCategory": "Work",
+      "taskPriority": "Medium",
+      "dueDate": "2026-12-05",
+      "taskStatus": "Pending",
+      "taskDescription": "abcd",
+      "id": "sOuhjVqaHTo"
+    },
+    {
+      "title": "kumar sanu songs",
+      "taskCategory": "Work",
+      "taskPriority": "Medium",
+      "dueDate": "2026-12-31",
+      "taskStatus": "Pending",
+      "taskDescription": "good",
+      "id": "k3mHasMFD0M"
+    },
+    {
+      "title": "create a case based loundary management system just like loundry wale",
+      "taskCategory": "Personal",
+      "taskPriority": "Low",
+      "dueDate": "2026-12-31",
+      "taskStatus": "Pending",
+      "taskDescription": "create using python + rest api + upload on python anywhere",
+      "id": "9ncpc_VaDRE"
+    },
+    {
+      "title": "create a case base atm withdrwal systems",
+      "taskCategory": "Urgent",
+      "taskPriority": "High",
+      "dueDate": "2026-12-10",
+      "taskStatus": "In Progress",
+      "taskDescription": "done argent based",
+      "id": "urY7JF_ucJE"
+    },
+    {
+      "title": "to do list",
+      "taskCategory": "Urgent",
+      "taskPriority": "Low",
+      "dueDate": "2025-11-08",
+      "taskStatus": "In Progress",
+      "taskDescription": "good",
+      "id": "dHlWR3ZXLeo"
+    },
+    {
+      "title": "angular js",
+      "taskCategory": "Urgent",
+      "taskPriority": "Low",
+      "dueDate": "2025-10-08",
+      "taskStatus": "Pending",
+      "taskDescription": "good",
+      "id": "AE-tT_09ChA"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
